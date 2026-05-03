@@ -36,8 +36,5 @@ A 2D tile-based game engine developed in Java featuring player movement, collisi
 - Save/load functionality
 - More advanced AI
 
-## Screenshots
-Add screenshots here.
-
 ## Author
 Mohamed Wageh Tayee
