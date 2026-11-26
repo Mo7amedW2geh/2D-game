@@ -26,7 +26,7 @@ public class UI {
 
     public UI(Game game){
         this.game = game;
-        Key key = new Key();
+        Key key = new Key(game);
         keyImage = key.image;
 
         arialFont_20 = new Font("Arial", Font.PLAIN, 20);

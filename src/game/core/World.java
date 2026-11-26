@@ -51,7 +51,7 @@ public class World {
             }
             bufferedReader.close();
 
-        } catch(Exception _){}
+        } catch(Exception ignored){}
     }
 
     public Tile getTile(float x, float y){

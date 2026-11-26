@@ -50,12 +50,18 @@ public class Display extends JPanel {
 
         //Tiles
         game.world.draw(g2d);
-        //Objects
+
+        //Objects & Entities
+
         for (Object object : game.objects) {
-            if (object != null) object.draw(g2d, game);
+            if (object != null && object.worldY < game.player.worldY + game.player.solidArea.height + 16) object.draw(g2d);
         }
-        //Player
         game.player.draw(g2d);
+        for (Object object : game.objects) {
+            if (object != null && object.worldY > game.player.worldY + game.player.solidArea.height + 16) object.draw(g2d);
+        }
+
+        //UI
         game.ui.draw(g2d);
 
         //long drawEnd = System.nanoTime();
